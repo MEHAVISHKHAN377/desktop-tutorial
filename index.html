@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud Portfolio & Task Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Cloud Engineer Portfolio</h1>
+      <p>Hosted on Microsoft Azure Static Web Apps</p>
+    </header>
+
+    <section class="card">
+      <h2>About My Cloud Journey</h2>
+      <p>Learning Public, Private, and Hybrid Cloud deployment models and building scalable web applications on Microsoft Azure.</p>
+    </section>
+
+    <section class="card">
+      <h2>Project Task Tracker</h2>
+      <div class="input-row">
+        <input type="text" id="taskInput" placeholder="Add a new Azure study task..." />
+        <button onclick="addTask()">Add</button>
+      </div>
+      <ul id="taskList"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
